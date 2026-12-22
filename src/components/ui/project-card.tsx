@@ -30,6 +30,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
     Pinia: "bg-[#ffcf4c] text-black",
     Docusaurus: "bg-[#44ce64] text-black",
     Tailwind: "bg-[#0b1120] text-[#38bdf8]",
+    Supabase: "bg-[#1c1c1c] text-[#3ecf8e]",
   }
 
   return (

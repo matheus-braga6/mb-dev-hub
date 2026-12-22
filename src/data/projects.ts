@@ -39,6 +39,19 @@ export const projects: Project[] = [
     demoUrl: "https://matheus-braga6.github.io/merrygo/",
   },
   {
+    id: "louvor-maringa",
+    title: "Louvor Maringá",
+    description: {
+      en: "An installable PWA built for my church's worship ministry, replacing spreadsheets and group chats with a single place for service schedules, band lineups, studio bookings and announcements, plus tools for musicians such as a chromatic tuner. Built with React, TypeScript and Supabase.",
+      pt: "Um PWA instalável desenvolvido para o ministério de louvor da minha igreja, substituindo planilhas e grupos de mensagem por um só lugar para escalas de culto, formações das bandas, agenda do estúdio e avisos, além de ferramentas para músicos, como um afinador cromático. Construído com React, TypeScript e Supabase.",
+    },
+    image: "./projects/louvor-maringa.webp",
+    technologies: ["TypeScript", "React", "Supabase", "Tailwind"],
+    type: "personal",
+    repoUrl: "https://github.com/matheus-braga6/louvor-bdn-maringa",
+    demoUrl: "https://louvormaringa.com.br",
+  },
+  {
     id: "piet-ecommerce",
     title: "Piet E-commerce",
     description: {
